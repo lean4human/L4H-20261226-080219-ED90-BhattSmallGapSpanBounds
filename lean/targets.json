@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-080219-ED90-BhattSmallGapSpanBounds",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "6f6a3226a8b5c1722255224c68e42802a08ae8b67688c98c54b7fba6e24e92ed",
+      "source": {
+        "revision": "41c6a00d09b640103dc9d5fd9868ae8e5dd4af27",
+        "path": "README.md",
+        "sha256": "807704d327e080c09d669cfec696b31ddd77b87fccd7df46a511ff652d5c0a9a",
+        "authors": [
+          "Jwalin Bhatt"
+        ],
+        "locator": "Jwalin Bhatt, OEIS A400690, revision twenty six, lines five, seven and eight, initial spans and bounds for three smaller limits and the comparison at ten.",
+        "prior_credit": "Jwalin Bhatt recorded the comparisons and gave further details in the entries on smaller gap limits and on the gap limit ten."
+      },
+      "reading": {
+        "en": {
+          "statement": "Arrange the primes in increasing order. For a positive integer $d$, split the list precisely at the gaps greater than $d$. Each maximal block is a cluster. Its span is its last prime minus its first, with span $0$ for a singleton. Number the clusters from $1$.\n\nFor $d=2,4,6$ the first cluster has span $5,21,87$, respectively. Every later cluster has span at most $2,16,78$, respectively. Thus the first cluster is the unique maximizer in each case.\n\nFor $d=10$ the initial span is $111$. A later cluster runs from $331$ to $467$, with span $136$.",
+          "title": "When the first prime cluster has uniquely largest span and when a later cluster exceeds it",
+          "value": "Uniform bounds on every later span at three gap limits are paired with an explicit cluster at a fourth limit."
+        },
+        "zh": {
+          "statement": "把所有素数从小到大排列。给定正整数 $d$，恰在相邻素数之差大于 $d$ 的地方断开。每个极大连续段称为一簇，跨度为末尾素数减去开头素数。单个素数构成的簇跨度为 $0$。各簇从 $1$ 开始编号。\n\n当 $d$ 依次为 $2,4,6$ 时，首簇的跨度依次为 $5,21,87$。此后每簇的跨度分别至多为 $2,16,78$。因此这三种情形下都只有第一簇达到最大跨度。\n\n当 $d=10$ 时，首簇的跨度为 $111$。后面有一簇从 $331$ 到 $467$，跨度为 $136$。",
+          "title": "第一簇的跨度何时唯一最大，何时会被后面的簇超过",
+          "value": "三个间隔上限各有适用于全部后续簇的跨度界，另一个上限有明确超过首簇的例子。"
+        }
+      }
+    }
+  }
 }
