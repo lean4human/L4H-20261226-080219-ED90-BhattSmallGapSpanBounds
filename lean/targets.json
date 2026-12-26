@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "6f6a3226a8b5c1722255224c68e42802a08ae8b67688c98c54b7fba6e24e92ed",
-      "source": {
-        "revision": "41c6a00d09b640103dc9d5fd9868ae8e5dd4af27",
-        "path": "README.md",
-        "sha256": "807704d327e080c09d669cfec696b31ddd77b87fccd7df46a511ff652d5c0a9a",
-        "authors": [
-          "Jwalin Bhatt"
-        ],
-        "locator": "Jwalin Bhatt, OEIS A400690, revision twenty six, lines five, seven and eight, initial spans and bounds for three smaller limits and the comparison at ten.",
-        "prior_credit": "Jwalin Bhatt recorded the comparisons and gave further details in the entries on smaller gap limits and on the gap limit ten."
-      },
       "reading": {
         "en": {
           "statement": "Arrange the primes in increasing order. For a positive integer $d$, split the list precisely at the gaps greater than $d$. Each maximal block is a cluster. Its span is its last prime minus its first, with span $0$ for a singleton. Number the clusters from $1$.\n\nFor $d=2,4,6$ the first cluster has span $5,21,87$, respectively. Every later cluster has span at most $2,16,78$, respectively. Thus the first cluster is the unique maximizer in each case.\n\nFor $d=10$ the initial span is $111$. A later cluster runs from $331$ to $467$, with span $136$.",
@@ -35,7 +23,43 @@
           "title": "第一簇的跨度何时唯一最大，何时会被后面的簇超过",
           "value": "三个间隔上限各有适用于全部后续簇的跨度界，另一个上限有明确超过首簇的例子。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A gap equal to the limit is allowed. There is no assertion that the example at ten is the only cluster with greater span.",
+        "correspondence": {
+          "conclusion": "Each of the three smaller limits has the stated unique maximum and later bound. At limit ten the specified cluster exceeds the initial span.",
+          "correspondence": "The first cluster starts at index zero. A positive starting index with the left boundary test identifies later clusters. For each small limit the two inequalities enforce the inclusive bound and strict comparison. At ten the cluster is identified by both endpoints and by the two outer gaps.",
+          "definitions": "Primes are indexed from zero. A cluster is a nonempty run of consecutive primes with each internal gap at most the chosen limit. A larger gap on either side or the start of the list makes the block maximal. The span is the last prime minus the first.",
+          "hypotheses": "Gap limits two, four, six and ten, with maximal clusters in the full sequence of primes.",
+          "reviewer": "site-review-80LeC1jbEdYViTdWuyY0iRKYf2cv1YDc6z-rlXy9dM0",
+          "scope": "A gap equal to the limit is allowed. There is no assertion that the example at ten is the only cluster with greater span.",
+          "source_statement": "Arrange the primes in increasing order. For a positive integer $d$, split the list precisely at the gaps greater than $d$. Each maximal block is a cluster. Its span is its last prime minus its first, with span $0$ for a singleton. Number the clusters from $1$.\n\nFor $d=2,4,6$ the first cluster has span $5,21,87$, respectively. Every later cluster has span at most $2,16,78$, respectively. Thus the first cluster is the unique maximizer in each case.\n\nFor $d=10$ the initial span is $111$. A later cluster runs from $331$ to $467$, with span $136$."
+        },
+        "dependencies": "Mathlib natural primes, increasing prime enumeration, finite sums, list indexing and order.",
+        "domains": "Primes are indexed from zero. A cluster is a nonempty run of consecutive primes with each internal gap at most the chosen limit. A larger gap on either side or the start of the list makes the block maximal. The span is the last prime minus the first.",
+        "evidence": {
+          "audit_sha256": "f9e3bede3e157a84f99a1aecf7ed008515443efd455ac65df32de1f73ed8ab45",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b0312e4338317afc244cbd46c8942dd14fd4b630815df9062fd3377f8bc6e202"
+        },
+        "nonvacuity": "The first cluster contains thirty primes. The prime two hundred and eleven is isolated by gaps of twelve on both sides.",
+        "preparer": "site-publication-41c6a00d09b640103dc9d5fd9868ae8e5dd4af27",
+        "reviewer": "site-review-80LeC1jbEdYViTdWuyY0iRKYf2cv1YDc6z-rlXy9dM0",
+        "source_sha256": "807704d327e080c09d669cfec696b31ddd77b87fccd7df46a511ff652d5c0a9a",
+        "target_digest": "6f6a3226a8b5c1722255224c68e42802a08ae8b67688c98c54b7fba6e24e92ed"
+      },
+      "source": {
+        "authors": [
+          "Jwalin Bhatt"
+        ],
+        "locator": "Jwalin Bhatt, OEIS A400690, revision twenty six, lines five, seven and eight, initial spans and bounds for three smaller limits and the comparison at ten.",
+        "path": "README.md",
+        "prior_credit": "Jwalin Bhatt recorded the comparisons and gave further details in the entries on smaller gap limits and on the gap limit ten.",
+        "revision": "41c6a00d09b640103dc9d5fd9868ae8e5dd4af27",
+        "sha256": "807704d327e080c09d669cfec696b31ddd77b87fccd7df46a511ff652d5c0a9a"
+      },
+      "state": "ready",
+      "target_digest": "6f6a3226a8b5c1722255224c68e42802a08ae8b67688c98c54b7fba6e24e92ed"
     }
   }
 }
